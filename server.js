@@ -349,7 +349,7 @@ function isThreatOrHarassment(text) {
 }
 
 /* ---------- Shared links (watch together and /open) ---------- */
-const ADULT_HOST = /(porn|xvideos|redtube|youporn|onlyfans|chaturbate|stripchat|hentai|brazzers|spankbang|(^|\.)xxx$|\.(xxx|porn|sex|adult)$)/i;
+const ADULT_HOST = /(porn|onlyfans|stripchat|hentai|spankbang|(^|\.)xxx$|\.(xxx|porn|sex|adult)$)/i;
 function safeShareUrl(raw, ownHost) {
   if (typeof raw !== "string" || raw.length > 2000 || /\s/.test(raw)) return null;
   let u;
